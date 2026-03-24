@@ -1,0 +1,140 @@
+{
+  // ----------------
+  // WORKBENCH / UI
+  // ----------------
+  "workbench.sideBar.location": "right", // Sidebar o‘ng tomonda ko‘rsatilsin
+  "gitlens.ai.model": "vscode", // GitLens AI modeli
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1", // GitLens VS Code Copilot modeli
+  "workbench.colorTheme": "Noctis", // Editor uchun rang mavzusi (theme)
+  "workbench.iconTheme": "material-icon-theme", // Explorer va fayllar uchun icon theme
+
+  // ----------------
+  // EDITOR FONT & LIGATURE
+  // ----------------
+  "editor.fontFamily": "Cascadia Code", // Editor uchun font oilasi
+  "editor.fontLigatures": true, // Font ligatures (==, => kabi belgilar birlashadi)
+  "editor.fontWeight": "600", // Font qalinligi
+  "editor.lineHeight": 30, // Har bir qatordagi balandlik
+  "editor.letterSpacing": 0.6, // Harf orasidagi masofa
+  "editor.fontSize": 16, // Font kattaligi
+  "editor.tabSize": 4, // Tab masofasi
+  "editor.formatOnSave": true, // Fayl saqlanganda avtomatik formatlash
+  "editor.cursorSmoothCaretAnimation": "on", // Cursor harakati silliq bo‘lsin
+  "editor.smoothScrolling": true, // Scroll silliq
+  "editor.cursorBlinking": "expand", // Cursor blinking turi
+  "editor.cursorWidth": 5, // Cursor qalinligi
+  "editor.cursorStyle": "line", // Cursor shakli
+
+  // ----------------
+  // EDITOR VISUALS
+  // ----------------
+  "editor.bracketPairColorization.enabled": true, // Qavslar rangli bo‘lsin
+  "editor.minimap.enabled": false, // MiniMapni o‘chirish
+  "eslint.validate": [
+    // ESLint qaysi fayllarni tekshiradi
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "editor.inlineSuggest.enabled": true, // Inline suggestion (AI / code suggestion)
+
+  // ----------------
+  // PRETTIER SETTINGS
+  // ----------------
+  "prettier.singleQuote": true, // Prettier uchun single quote
+  "prettier.semi": false, // Prettier uchun semi kolon olib tashlash
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode" // JSONC fayllar uchun formatter
+  },
+  "explorer.confirmDelete": false, // Fayl o‘chirishda tasdiq so‘rashni o‘chirish
+
+  // ----------------
+  // TERMINAL FONT & CURSOR
+  // ----------------
+  "terminal.integrated.fontFamily": "Fira Code, Consolas, monospace", // Terminal font
+  "terminal.integrated.fontSize": 14, // Terminal font kattaligi
+  "terminal.integrated.cursorStyle": "block", // Terminal cursor shakli
+  "terminal.integrated.cursorBlinking": true, // Terminal cursor blinking
+  "terminal.integrated.cursorWidth": 2, // Terminal cursor qalinligi
+
+  // ----------------
+  // TERMINAL COLORS
+  // ----------------
+  "workbench.colorCustomizations": {
+    "terminalCursor.foreground": "#c678dd", // Terminal cursor rangi
+    "terminal.background": "#1e1e2e", // Terminal fon rangi
+    "terminal.foreground": "#abb2bf", // Terminal matn rangi
+    "terminal.selectionBackground": "#3e4451", // Terminal select rang
+    "terminal.ansiBlack": "#000000", // ANSI ranglar (terminal text)
+    "terminal.ansiRed": "#ff5555",
+    "terminal.ansiGreen": "#50fa7b",
+    "terminal.ansiYellow": "#f1fa8c",
+    "terminal.ansiBlue": "#6272a4",
+    "terminal.ansiMagenta": "#ff79c6",
+    "terminal.ansiCyan": "#8be9fd",
+    "terminal.ansiWhite": "#f8f8f2",
+    "terminal.ansiBrightBlack": "#44475a",
+    "terminal.ansiBrightRed": "#ff6e6e",
+    "terminal.ansiBrightGreen": "#69ff94",
+    "terminal.ansiBrightYellow": "#ffffa5",
+    "terminal.ansiBrightBlue": "#d6acff",
+    "terminal.ansiBrightMagenta": "#ff92df",
+    "terminal.ansiBrightCyan": "#a4ffff",
+    "terminal.ansiBrightWhite": "#ffffff",
+    "editorCursor.foreground": "#FFFF00" // Editor cursor rangi
+  },
+
+  // ----------------
+  // SCROLL & SMOOTHNESS
+  // ----------------
+  "terminal.integrated.cursorSmoothCaretAnimation": true, // Terminal cursor smooth
+  "editor.lineHighlightBackground": "#2c313a", // Editor current line highlight
+  "editor.selectionBackground": "#3e4451", // Editor text select rang
+  "editor.renderWhitespace": "all", // Bo‘sh joylarni ko‘rsatish
+  "editor.renderControlCharacters": true, // Control character ko‘rsatish
+  "editor.glyphMargin": true, // Breakpoint margin
+  "editor.rulers": [80, 120], // Kod uzunligini vizual chiziqlar
+  "editor.hover.enabled": "on", // Kod ustida hover info
+  "editor.formatOnPaste": true, // Paste qilinganda formatlash
+  "editor.codeLens": true, // Funksiya ustida info (references / test run)
+  "terminal.integrated.scrollback": 10000, // Terminalda ko‘p buyruq saqlash
+  "terminal.integrated.lineHeight": 1.5, // Terminal line spacing
+  "terminal.integrated.letterSpacing": 1, // Terminal harf spacing
+  "terminal.integrated.rightClickBehavior": "copyPaste", // Terminal right click copy/paste
+
+  // ----------------
+  // WORKBENCH UI / VIEW
+  // ----------------
+  "workbench.statusBar.visible": true, // Status bar ko‘rsatish
+  "workbench.tree.indent": 20, // Explorer papka indent
+  "files.autoSave": "afterDelay", // Fayl avtomatik saqlash
+  "files.autoSaveDelay": 1000, // Saqlash kechikishi (ms)
+  "breadcrumbs.enabled": true, // Breadcrumbs bar
+  "window.zoomLevel": 0, // VS Code zoom darajasi
+  "editor.suggestSelection": "first", // Auto suggestion select birinchi variant
+
+  // ----------------
+  // FILE & SEARCH EXCLUDE
+  // ----------------
+  "files.exclude": {
+    "**/.git": true, // Git papkasi Explorer’da yashiriladi
+    "**/.DS_Store": true, // Mac OS fayllari yashiriladi
+    "**/node_modules": true, // Node.js kutubxonalar yashiriladi
+    "**/dist": true, // Build papkasi yashiriladi
+    "**/build": true, // Create React App build papkasi yashiriladi
+    "**/.vscode": true, // VS Code sozlamalari papkasi yashiriladi
+    "**/*.log": true // Log fayllar yashiriladi
+  },
+  "search.exclude": {
+    "**/node_modules": true, // Node.js kutubxonalar qidiruvdan tashlanadi
+    "**/dist": true, // Build papkasi qidiruvdan tashlanadi
+    "**/build": true, // Build papkasi qidiruvdan tashlanadi
+    "**/.git": true, // Git papkasi qidiruvdan tashlanadi
+    "**/.vscode": true, // VS Code sozlamalari qidiruvdan tashlanadi
+    "**/*.log": true // Log fayllar qidiruvdan tashlanadi
+  }
+  // ----------------
+  // EDITOR PRO ENHANCEMENTS
+  // ----------------
+}
